@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task0.V27.Lib/Tyuiu.IvanovEY.Sprint4.Task0.V27.Lib.csproj" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task0.V27.Test/Tyuiu.IvanovEY.Sprint4.Task0.V27.Test.csproj" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task0.V27/Tyuiu.IvanovEY.Sprint4.Task0.V27.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task1.V13.Lib/Tyuiu.IvanovEY.Sprint4.Task1.V13.Lib.csproj" Id="037f6fb2-8bd7-477e-8e28-3ea072e435af" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task1.V13.Test/Tyuiu.IvanovEY.Sprint4.Task1.V13.Test.csproj" Id="c62de395-456b-40f2-b072-ab9e1fe41b36" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task1.V13/Tyuiu.IvanovEY.Sprint4.Task1.V13.csproj" Id="bff4c2e0-f94f-4959-a006-748230efc419" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task2.V25.Lib/Tyuiu.IvanovEY.Sprint4.Task2.V25.Lib.csproj" Id="09a50d9a-91f9-4b92-8295-c8c1d3aaba63" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task2.V25.Test/Tyuiu.IvanovEY.Sprint4.Task2.V25.Test.csproj" Id="d9b1e82a-7c93-40ac-ba01-a786f6b279ac" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task2.V25/Tyuiu.IvanovEY.Sprint4.Task2.V25.csproj" Id="b0e21e57-402d-4a33-bab2-a12393619aa7" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task3.V15.Lib/Tyuiu.IvanovEY.Sprint4.Task3.V15.Lib.csproj" Id="341d6f36-f198-4b43-9b00-1474be559766" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task3.V15.Test/Tyuiu.IvanovEY.Sprint4.Task3.V15.Test.csproj" Id="a1055f0f-1858-45ea-bacc-e9f8324a2703" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task3.V15/Tyuiu.IvanovEY.Sprint4.Task3.V15.csproj" Id="fc5b1180-8c33-48cc-995f-2065d401bd47" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task4.V27.Lib/Tyuiu.IvanovEY.Sprint4.Task4.V27.Lib.csproj" Id="a09e3678-8cfb-4721-9066-8f2bf8ea54c7" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task4.V27.Test/Tyuiu.IvanovEY.Sprint4.Task4.V27.Test.csproj" Id="537e1de3-4733-48ae-8ae3-b51f66d1071d" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task4.V27/Tyuiu.IvanovEY.Sprint4.Task4.V27.csproj" Id="18aac528-e8d9-43b2-bb84-1e63cd6b203f" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task5.V24.Lib/Tyuiu.IvanovEY.Sprint4.Task5.V24.Lib.csproj" Id="895086ac-55e5-47be-802d-a03539c06f06" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task5.V24.Test/Tyuiu.IvanovEY.Sprint4.Task5.V24.Test.csproj" Id="c1ee2d41-7fb6-41e5-b023-353e61919537" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task5.V24/Tyuiu.IvanovEY.Sprint4.Task5.V24.csproj" Id="61b2dc24-7272-4de5-8c85-63eb829516b6" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task6.V16.Lib/Tyuiu.IvanovEY.Sprint4.Task6.V16.Lib.csproj" Id="d344c3d0-4cbb-4e9e-9b7b-e0ad2264e772" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task6.V16.Test/Tyuiu.IvanovEY.Sprint4.Task6.V16.Test.csproj" Id="c3fb1f9f-45c6-401a-ae29-510551fb8cb8" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task6.V16/Tyuiu.IvanovEY.Sprint4.Task6.V16.csproj" Id="f79dce42-be8f-43f5-b4bb-4d92eea9ebea" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task7.V28.Lib/Tyuiu.IvanovEY.Sprint4.Task7.V28.Lib.csproj" Id="2fb7627f-7463-46a9-8e76-fe1ee23d2ffb" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task7.V28.Test/Tyuiu.IvanovEY.Sprint4.Task7.V28.Test.csproj" Id="bff47ac2-fe72-4afc-a2b0-bd76cad45758" />
+    <Project Path="Tyuiu.IvanovEY.Sprint4.Task7.V28/Tyuiu.IvanovEY.Sprint4.Task7.V28.csproj" Id="f9f77353-ae4c-4b10-b73e-246b295e5367" />
+  </Folder>
+</Solution>
